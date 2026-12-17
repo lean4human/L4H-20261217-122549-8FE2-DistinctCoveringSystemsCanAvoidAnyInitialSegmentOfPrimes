@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-122549-8FE2-DistinctCoveringSystemsCanAvoidAnyInitialSegmentOfPrimes",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "424e13b8370e25fb3f158426bf4ba151788ba37f9b7cdac3c5e2433531994032",
+      "source": {
+        "revision": "94d1f4dac847b2e9029332fe22995ac146ac9050",
+        "path": "README.md",
+        "sha256": "b1bcbe40019d09fa9a4752b609c38811758fa320b1da9ae692424a37d58e16fb",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed p. 235 (PDF p. 15), Part I, item 24, the parenthetical “or not divisible by the first r primes” in the question following (I.24.1).",
+        "prior_credit": "Paul Erdős posed the question. Robert (Bob) Hough proved that a distinct covering system has a modulus at most ten to the sixteenth. Prohibiting every prime up to that bound forces every modulus above it, so a system for that prime prefix cannot exist."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every positive integer $r$, does there exist a finite family of congruences $z\\equiv a_i\\pmod{m_i}$ whose moduli $m_i>1$ are pairwise distinct, such that none of the first $r$ primes divides any modulus and every integer $z$ satisfies at least one congruence? The family may depend on $r$.",
+          "title": "Can distinct covering systems avoid any initial segment of primes?",
+          "value": "The formal statement gives an explicit quantifier for the length of the prohibited prime prefix and requires one finite family to cover all integers for each length."
+        },
+        "zh": {
+          "statement": "对每个正整数 $r$，是否存在一族有限个同余式 $z\\equiv a_i\\pmod{m_i}$，其模数 $m_i>1$ 两两不同，且前 $r$ 个素数中的任何一个都不整除任何模数，每个整数 $z$ 都满足其中至少一个同余式？这族同余式可随 $r$ 变化。",
+          "title": "互异模数覆盖系能否避开任意多个最小的素数？",
+          "value": "形式化对禁止使用的素数初段长度作显式量化，并要求对每个长度用一族有限个同余式覆盖所有整数。"
+        }
+      }
+    }
+  }
 }
